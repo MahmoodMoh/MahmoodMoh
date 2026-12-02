@@ -4,7 +4,7 @@
 
 ## / About
 
-Electronics engineering student at Metropolia University of Applied Sciences, Finland. I explore hardware design and development, from circuit-level analysis and simulation to prototyping, instrumentation and experimental validation.
+Electrical & Electronics engineering student at Metropolia University of Applied Sciences, Finland. I explore hardware design and development, from circuit-level analysis and simulation to prototyping, instrumentation and experimental validation.
 
 ## / Engineering domains
 
