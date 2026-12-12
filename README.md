@@ -19,6 +19,13 @@ Electrical & Electronics engineering student at Metropolia University of Applied
 | **Vending Machine** | Console-based C++ application · classes, polymorphism, inventory and purchases | [Explore C++ project](https://github.com/MahmoodMoh/MicroController/tree/main/VendingMachine) |
 | **electronics.lab** | Personal engineering portfolio and project catalogue | [Website](https://mahmoodmoh.github.io/) · [Source](https://github.com/MahmoodMoh/MahmoodMoh.github.io) |
 
+## / Deployed software beta
+
+**RuralShare — Sustainable Community Mobility**  
+Metropolia innovation project: community ride-sharing, delivery offers, journey planning and assistance. Built with Next.js, React, TypeScript, Supabase/PostgreSQL and external transport APIs; deployed on Vercel. Controlled beta testing is in progress; source code remains private.
+
+[Portfolio project catalogue](https://mahmoodmoh.github.io/#projects) · [Open beta (access may be restricted)](https://ruralshare-mahmood-mohammadi.vercel.app/)
+
 ## / Project catalogue — documentation in preparation
 
 The following project repositories are currently private while I organize the original project files, simulations and documentation. Public project descriptions are available on my [portfolio website](https://mahmoodmoh.github.io/#projects).
