@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/header.svg" alt="Mahmood Mohammadi — electronics.lab, from circuits to systems" width="900" /></p>
 
-<p align="center"><a href="https://mahmoodmoh.github.io/"><strong>PORTFOLIO WEBSITE ↗</strong></a> &nbsp; · &nbsp; <a href="https://github.com/MahmoodMoh?tab=repositories">REPOSITORIES ↗</a></p>
+<p align="center"><a href="https://mahmood-portfolio-nu.vercel.app/"><strong>PORTFOLIO WEBSITE ↗</strong></a> &nbsp; · &nbsp; <a href="https://github.com/MahmoodMoh?tab=repositories">REPOSITORIES ↗</a></p>
 
 ## / About
 
@@ -17,18 +17,18 @@ Electrical & Electronics engineering student at Metropolia University of Applied
 | **Wideband Automatic Gain Control** | Bachelor's thesis · VGA, logarithmic detector, feedback loop and RF receiver subsystem | [Explore AGC](https://github.com/MahmoodMoh/Wideband-Automatic-Gain-Control-AGC-) |
 | **Smart Greenhouse — CPS** | Arduino Uno, ATmega328PB, SPI, sensor acquisition and actuator control | [Explore CPS](https://github.com/MahmoodMoh/Cyber-Physical-System) |
 | **Vending Machine** | Console-based C++ application · classes, polymorphism, inventory and purchases | [Explore C++ project](https://github.com/MahmoodMoh/MicroController/tree/main/VendingMachine) |
-| **electronics.lab** | Personal engineering portfolio and project catalogue | [Website](https://mahmoodmoh.github.io/) · [Source](https://github.com/MahmoodMoh/MahmoodMoh.github.io) |
+| **electronics.lab** | Personal engineering portfolio and project catalogue | [Website](https://mahmood-portfolio-nu.vercel.app/) · [Source](https://github.com/MahmoodMoh/MahmoodMoh.github.io) |
 
 ## / Deployed software beta
 
 **RuralShare — Sustainable Community Mobility**  
 Metropolia innovation project: community ride-sharing, delivery offers, journey planning and assistance. Built with Next.js, React, TypeScript, Supabase/PostgreSQL and external transport APIs; deployed on Vercel. Controlled beta testing is in progress; source code remains private.
 
-[Portfolio project catalogue](https://mahmoodmoh.github.io/#projects) · [Open beta (access may be restricted)](https://ruralshare-mahmood-mohammadi.vercel.app/)
+[Portfolio project catalogue](https://mahmood-portfolio-nu.vercel.app/#projects) · [Open beta (access may be restricted)](https://ruralshare-mahmood-mohammadi.vercel.app/)
 
 ## / Project catalogue — documentation in preparation
 
-The following project repositories are currently private while I organize the original project files, simulations and documentation. Public project descriptions are available on my [portfolio website](https://mahmoodmoh.github.io/#projects).
+The following project repositories are currently private while I organize the original project files, simulations and documentation. Public project descriptions are available on my [portfolio website](https://mahmood-portfolio-nu.vercel.app/#projects).
 
 | Discipline | Projects |
 | --- | --- |
@@ -54,4 +54,4 @@ I distinguish simulated behaviour, design targets and experimentally measured re
 
 ---
 
-<p align="center"><a href="https://mahmoodmoh.github.io/">electronics.lab / Engineering portfolio</a></p>
+<p align="center"><a href="https://mahmood-portfolio-nu.vercel.app/">electronics.lab / Engineering portfolio</a></p>
